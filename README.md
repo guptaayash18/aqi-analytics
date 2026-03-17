@@ -201,7 +201,4 @@ npm start
 
 Proprietary - Internal use only
 
-## Support
-
-For issues or questions, contact the development team.
 
